@@ -7,10 +7,21 @@
 
 .app-header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
   margin-bottom: 16px;
+}
+
+.app-header-usuario {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.usuario-nombre {
+  font-weight: 600;
 }
 
 .app-header label {
@@ -22,6 +33,17 @@
 
 .app-header input {
   width: 70px;
+}
+
+.conectar-rapido {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.conectar-rapido .mensaje-ok {
+  color: #2e7d32;
 }
 
 .app-nav {

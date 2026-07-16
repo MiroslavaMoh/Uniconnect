@@ -15,6 +15,10 @@ async function request(path, options = {}) {
   return data;
 }
 
+export function obtenerUsuario(usuario_id) {
+  return request(`/usuarios/${usuario_id}`);
+}
+
 export function buscarUsuarios({ carrera, habilidad }) {
   const params = new URLSearchParams();
   if (carrera) params.set('carrera', carrera);
