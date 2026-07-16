@@ -1,0 +1,75 @@
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.app-header label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.app-header input {
+  width: 70px;
+}
+
+.app-nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #e5e4e7;
+}
+
+.app-nav button {
+  padding: 8px 12px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+
+.app-nav button.activa {
+  border-bottom-color: #aa3bff;
+  font-weight: 600;
+}
+
+article {
+  border: 1px solid #e5e4e7;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+article header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+li {
+  border: 1px solid #e5e4e7;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  list-style: none;
+}
+
+ul {
+  padding: 0;
+}
+
+[role='alert'] {
+  color: #c0392b;
+}
